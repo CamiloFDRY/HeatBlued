@@ -1762,6 +1762,19 @@
         }
       }
     },
+    "collection_heatblued": {
+      "name": "Collection — Heat Blued",
+      "settings": {
+        "show_description": { "label": "Show collection description" },
+        "header_grid": { "content": "Product grid" },
+        "products_per_page": { "label": "Products per page" },
+        "columns_desktop": { "label": "Columns on desktop" },
+        "columns_mobile": { "label": "Columns on mobile" },
+        "header_filters": { "content": "Filters & sorting" },
+        "enable_filtering": { "label": "Enable filtering" },
+        "enable_sorting": { "label": "Enable sorting" }
+      }
+    },
     "main-collection-product-grid": {
       "name": "Product grid",
       "settings": {
@@ -3395,6 +3408,162 @@
       },
       "presets": {
         "name": "Collapsible content"
+      }
+    },
+    "about_heat_home": {
+      "name": "About Heat Blued",
+      "settings": {
+        "header_image": { "content": "Image" },
+        "image": { "label": "Image" },
+        "header_content": { "content": "Content" },
+        "subheading": {
+          "label": "Small heading (optional)",
+          "default": "Since 1970"
+        },
+        "heading": {
+          "label": "Heading",
+          "default": "Crafted for the discerning collector"
+        },
+        "description": {
+          "label": "Description",
+          "default": "<p>Heat Blued is a curated destination for rare and exceptional timepieces. Each watch in our collection is selected for its provenance, movement quality, and enduring design.</p>"
+        },
+        "header_button": { "content": "Button" },
+        "button_label": {
+          "label": "Button label",
+          "default": "Discover our story"
+        },
+        "button_link": { "label": "Button link" },
+        "header_layout": { "content": "Layout" },
+        "layout": {
+          "label": "Image position",
+          "options": {
+            "image_left": "Image left",
+            "image_right": "Image right"
+          }
+        },
+        "color_scheme": {
+          "label": "Color scheme",
+          "options": {
+            "light": "Light",
+            "dark": "Dark"
+          }
+        }
+      },
+      "presets": {
+        "name": "About Heat Blued"
+      }
+    },
+    "featured_products_home": {
+      "name": "Featured products",
+      "settings": {
+        "title": {
+          "label": "Section title",
+          "default": "Featured products"
+        },
+        "header_shop_all": { "content": "Shop all link" },
+        "shop_all_label": {
+          "label": "Link label",
+          "default": "Shop all"
+        },
+        "shop_all_url": { "label": "Link URL" },
+        "header_products": { "content": "Products" },
+        "product_1": { "label": "Product 1" },
+        "product_2": { "label": "Product 2" },
+        "product_3": { "label": "Product 3" },
+        "header_display": { "content": "Display" },
+        "show_description": { "label": "Show description" }
+      },
+      "presets": {
+        "name": "Featured products"
+      }
+    },
+    "main_slider_home": {
+      "name": "Main slider home",
+      "settings": {
+        "header_layout": { "content": "Layout" },
+        "slide_height": {
+          "label": "Slide height",
+          "options": {
+            "small": "Small",
+            "medium": "Medium",
+            "large": "Large",
+            "full": "Full screen"
+          }
+        },
+        "transition": {
+          "label": "Transition effect",
+          "options": {
+            "slide": "Slide",
+            "fade": "Fade"
+          }
+        },
+        "header_autoplay": { "content": "Autoplay" },
+        "autoplay": { "label": "Enable autoplay" },
+        "autoplay_speed": { "label": "Change slides every" },
+        "header_navigation": { "content": "Navigation" },
+        "show_dots": { "label": "Show dot indicators" },
+        "show_arrows": { "label": "Show prev/next arrows" }
+      },
+      "blocks": {
+        "slide": {
+          "name": "Slide",
+          "settings": {
+            "header_image": { "content": "Image" },
+            "image": { "label": "Image" },
+            "overlay_opacity": { "label": "Image overlay opacity" },
+            "header_content": { "content": "Content" },
+            "heading": {
+              "label": "Heading",
+              "default": "Headline goes here"
+            },
+            "heading_size": { "label": "Heading size" },
+            "description": {
+              "label": "Description",
+              "default": "<p>Sub header information about a specific featured product or article goes here over one or two lines</p>"
+            },
+            "header_button": { "content": "Button" },
+            "button_label": {
+              "label": "Button label",
+              "default": "Find out more"
+            },
+            "button_link": { "label": "Button link" },
+            "button_style": {
+              "label": "Button style",
+              "options": {
+                "outline": "Outline",
+                "filled": "Filled (white)",
+                "primary": "Filled (dark)"
+              }
+            },
+            "header_layout": { "content": "Layout" },
+            "content_position": {
+              "label": "Content position",
+              "options": {
+                "top_left": "Top left",
+                "top_center": "Top center",
+                "top_right": "Top right",
+                "middle_left": "Middle left",
+                "middle_center": "Middle center",
+                "middle_right": "Middle right",
+                "bottom_left": "Bottom left",
+                "bottom_center": "Bottom center",
+                "bottom_right": "Bottom right"
+              }
+            },
+            "text_alignment": {
+              "label": "Text alignment",
+              "options": {
+                "left": "Left",
+                "center": "Center",
+                "right": "Right"
+              }
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "Main slider home"
       }
     }
   }
